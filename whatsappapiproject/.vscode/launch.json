@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "chrome",
+      "request": "launch",
+      "name": "Dashboard (Chrome)",
+      "url": "http://localhost:5173",
+      "webRoot": "${workspaceFolder}/whatsapp-agent-dashboard",
+      "preLaunchTask": "npm: dev - whatsapp-agent-dashboard"
+    },
+    {
+      "type": "chrome",
+      "request": "launch",
+      "name": "Dashboard (attach — dev server already running)",
+      "url": "http://localhost:5173",
+      "webRoot": "${workspaceFolder}/whatsapp-agent-dashboard"
+    }
+  ]
+}
