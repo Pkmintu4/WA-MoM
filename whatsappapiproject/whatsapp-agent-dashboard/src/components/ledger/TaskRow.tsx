@@ -1,9 +1,10 @@
+import React from 'react'
 import { Calendar, User } from 'lucide-react'
 import { DOMAINS } from '../../data/domainConfig'
 import TaskStatusBadge from '../ui/TaskStatusBadge'
 import { formatDeadline } from '../../utils/taskUtils'
 
-export default function TaskRow({ task }) {
+export default function TaskRow({ task }: { task: any }) {
   const domain = DOMAINS[task.domain] ?? DOMAINS.Software
   const Icon = domain.icon
 

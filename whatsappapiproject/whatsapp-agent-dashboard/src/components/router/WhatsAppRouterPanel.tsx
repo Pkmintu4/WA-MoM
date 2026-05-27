@@ -1,7 +1,8 @@
+import React from 'react'
 import { MessageSquare, Phone, Users } from 'lucide-react'
 import PulsingDot from '../ui/PulsingDot'
 
-function SessionBadge({ member }) {
+function SessionBadge({ member }: { member: any }) {
   if (member.sessionState === 'active' && member.activeAgent) {
     return (
       <span className="inline-flex items-center gap-2 rounded-full border border-emerald-500/50 bg-emerald-500/15 px-3 py-1 text-xs font-semibold text-emerald-300">
@@ -18,7 +19,7 @@ function SessionBadge({ member }) {
   )
 }
 
-export default function WhatsAppRouterPanel({ team }) {
+export default function WhatsAppRouterPanel({ team }: { team: any[] }) {
   return (
     <section className="rounded-2xl border border-slate-700/80 bg-slate-900/60 p-5 shadow-lg shadow-slate-950/40">
       <div className="mb-4 flex items-center gap-3">

@@ -1,8 +1,9 @@
+import React from 'react'
 import { Activity, MessageCircle, Wifi } from 'lucide-react'
 import PulsingDot from '../ui/PulsingDot'
 import MetricCard from '../ui/MetricCard'
 
-export default function StatusHeader({ metrics }) {
+export default function StatusHeader({ metrics }: { metrics: any }) {
   return (
     <header className="border-b border-slate-800 bg-slate-900/80 backdrop-blur-md">
       <div className="mx-auto flex max-w-[1600px] flex-col gap-6 px-6 py-5 lg:flex-row lg:items-center lg:justify-between">

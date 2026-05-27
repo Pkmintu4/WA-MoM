@@ -6,7 +6,7 @@ Production-style React dashboard for monitoring Master AI parsing, WhatsApp slav
 
 ```
 src/
-├── App.jsx                 # Composition root
+├── main.tsx               # Composition root (uses `router/AppRouter`)
 ├── hooks/
 │   └── useDashboardState.js   # State + dispatch simulation
 ├── data/

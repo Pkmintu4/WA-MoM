@@ -1,11 +1,19 @@
+import React from 'react'
 import { FileText, Loader2, Send } from 'lucide-react'
+
+type Props = {
+  meetingText: string
+  onTextChange: (s: string) => void
+  onSubmit: () => void
+  isParsing: boolean
+}
 
 export default function MeetingIngestionPanel({
   meetingText,
   onTextChange,
   onSubmit,
   isParsing,
-}) {
+}: Props) {
   return (
     <section className="flex h-full flex-col rounded-2xl border border-slate-700/80 bg-gradient-to-br from-slate-900 to-slate-900/50 p-6 shadow-xl shadow-slate-950/50">
       <div className="mb-4 flex items-start gap-3">
@@ -28,7 +36,7 @@ export default function MeetingIngestionPanel({
       <textarea
         id="meeting-minutes"
         value={meetingText}
-        onChange={(e) => onTextChange(e.target.value)}
+        onChange={(e) => onTextChange((e.target as HTMLTextAreaElement).value)}
         disabled={isParsing}
         placeholder={`Example:\n- Arjun: Complete EMI validation on PCB rev-C by Friday.\n- Priya: Update IEC 62304 docs before audit.\n- Sofia: Ship webhook retry logic to staging.`}
         className="min-h-[280px] flex-1 resize-y rounded-xl border border-slate-600/80 bg-slate-950/80 px-4 py-3 text-sm leading-relaxed text-slate-200 placeholder:text-slate-600 focus:border-violet-500 focus:outline-none focus:ring-2 focus:ring-violet-500/30 disabled:opacity-60"

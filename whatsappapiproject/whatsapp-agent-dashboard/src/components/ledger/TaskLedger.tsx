@@ -1,7 +1,8 @@
+import React from 'react'
 import { Database } from 'lucide-react'
 import TaskRow from './TaskRow'
 
-export default function TaskLedger({ tasks }) {
+export default function TaskLedger({ tasks }: { tasks: any[] }) {
   return (
     <section className="flex flex-1 flex-col rounded-2xl border border-slate-700/80 bg-slate-900/60 p-5 shadow-lg shadow-slate-950/40">
       <div className="mb-4 flex items-center gap-3">

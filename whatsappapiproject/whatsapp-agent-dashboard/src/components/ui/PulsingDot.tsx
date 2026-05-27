@@ -1,4 +1,10 @@
-export default function PulsingDot({ color = 'bg-emerald-400' }) {
+import React from 'react'
+
+type Props = {
+  color?: string
+}
+
+export default function PulsingDot({ color = 'bg-emerald-400' }: Props) {
   return (
     <span className="relative flex h-2.5 w-2.5">
       <span
